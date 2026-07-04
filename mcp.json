@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "memra": {
+      "url": "https://usememra.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${MEMRA_API_KEY}"
+      }
+    }
+  }
+}
